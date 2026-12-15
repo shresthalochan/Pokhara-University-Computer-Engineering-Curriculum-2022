@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shresthalochan.github.io/Pokhara-University-Computer-Engineering-Curriculum-2022/sitemap.xml
